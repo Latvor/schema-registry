@@ -1,0 +1,58 @@
+{
+  "protocol": "membus.schema-registry/1",
+  "meaning": "Exact Git-blob provenance of the built source and release inputs; documentation only, not a runtime offer, published document or adoption claim",
+  "major": 1,
+  "minor": 0,
+  "contracts": [
+    {
+      "role": "Built identity types, bundle loader, local selection, result envelope and scoped absences",
+      "bytes": 16793,
+      "source_ref": "src/lib.rs",
+      "sha256": "d7d2ae0fdda768ce1665da985ebf3c0ad18156906e7de1f2239d724a0e84490e"
+    },
+    {
+      "role": "Built explicit CLI options and result/error projections",
+      "bytes": 10350,
+      "source_ref": "src/main.rs",
+      "sha256": "58701323f04996b61cb87c4c5e971d56b737e0f149184ae5b647ce5c1c567e64"
+    },
+    {
+      "role": "Declared direct dependency versions",
+      "bytes": 391,
+      "source_ref": "Cargo.toml",
+      "sha256": "fbdb79738ce323b5797619178c9badab0351b213b1843819f182136e5cde8d38"
+    },
+    {
+      "role": "Resolved dependency identities and registry checksums",
+      "bytes": 4901,
+      "source_ref": "Cargo.lock",
+      "sha256": "9fe68c165dfb17decb8669d5301ebb03cc3d37f206740f8561df1b36198d8d2e"
+    },
+    {
+      "role": "Current release-definition manifest indexing all bundled exact identities",
+      "bytes": 23846,
+      "source_ref": "bundles/manifest.json",
+      "sha256": "e8348c3ac926447de03fb65a8fd73424fb8dcd5e631690a5c01e0a1538dc32c5"
+    },
+    {
+      "role": "Checkout preservation of exact bundled definition bytes",
+      "bytes": 92,
+      "source_ref": ".gitattributes",
+      "sha256": "64df9318da35478f56f1ce9d0d158c402ac1c6fe8025bf4c4aef1579a71e569e"
+    }
+  ],
+  "upstream_pins": [
+    {
+      "path": "packages/ecosystem-runtime/src/coord_ecosystem/settlement_routes.py",
+      "role": "Authoritative OUTCOMES vocabulary for compute-continuation/v2"
+    },
+    {
+      "path": "packages/ecosystem-runtime/src/coord_ecosystem/compute_jobs.py",
+      "role": "Authoritative ComputeKind vocabulary for compute-continuation/v2"
+    },
+    {
+      "path": "src/scorecard/score.rs",
+      "role": "Authoritative partial composite nullability rule for scorecard-snapshot/v2"
+    }
+  ]
+}

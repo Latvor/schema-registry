@@ -1,0 +1,8 @@
+/target/
+/var/
+/state/
+/captures/
+/benchmarks/
+*.log
+__pycache__/
+*.py[cod]
